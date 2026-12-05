@@ -1,0 +1,15 @@
+plugins {
+    id("com.android.application") version "8.5.0"
+    id("org.jetbrains.kotlin.android") version "1.9.24"
+}
+android {
+    namespace = "com.app.webalert"
+    compileSdk = 34
+    defaultConfig { applicationId = "com.app.webalert"; minSdk = 24; targetSdk = 34 }
+    compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("androidx.work:work-runtime-ktx:2.9.0")
+}
